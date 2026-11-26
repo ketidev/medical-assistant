@@ -191,10 +191,3 @@ uvicorn main:app --host 0.0.0.0 --port 10000
 ## ⚠️ Disclaimer
 
 This application is intended for educational and informational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
-
-## 👩‍💻 Author
-
-**Keti Khetsuriani**
-
-- GitHub: [@ketidev](https://github.com/ketidev)
-- LinkedIn: [Keti Khetsuriani](https://www.linkedin.com/in/ketikhetsuriani/)
